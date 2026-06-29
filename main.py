@@ -1,0 +1,11 @@
+#Birthday storing
+Dad=str(input("Enter Dads Birthday date- "))
+You=str(input("Enter Your Birthday date- "))
+Mom=str(input("Enter Moms Birthday date- "))
+Sis=str(input("Enter Sisters Birthday date- "))
+Cousin=str(input("Enter Cousins Birthday date- "))
+print(Dad)
+print(You)
+print(Mom)
+print(Sis)
+print(Cousin)
